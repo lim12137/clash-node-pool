@@ -1,10 +1,10 @@
 {
-  "tested_at": "2026-12-10T18:11:10+08:00",
+  "tested_at": "2026-12-11T00:13:04+08:00",
   "source": {
     "upstream": "free-nodes/clashfree",
     "source_file": "clash20261210.yml",
     "source_url": "https://api.github.com/repos/free-nodes/clashfree/contents/clash20261210.yml?ref=main",
-    "fetched_at": "2026-12-10T18:11:04+08:00",
+    "fetched_at": "2026-12-11T00:12:58+08:00",
     "raw_count": 1,
     "merged_count": 1
   },
@@ -20,7 +20,7 @@
       "type": "ss",
       "server": "202.50.253.18",
       "port": 19999,
-      "delay_ms": 485
+      "delay_ms": 530
     }
   ],
   "failed": [
