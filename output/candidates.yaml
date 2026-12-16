@@ -1,11 +1,11 @@
 meta:
   upstream: free-nodes/clashfree
-  source_file: clash20261216.yml
-  source_url: https://api.github.com/repos/free-nodes/clashfree/contents/clash20261216.yml?ref=main
-  fetched_at: '2026-12-17T01:04:16+08:00'
+  source_file: clash20261217.yml
+  source_url: https://api.github.com/repos/free-nodes/clashfree/contents/clash20261217.yml?ref=main
+  fetched_at: '2026-12-17T07:57:57+08:00'
   raw_count: 1
   merged_count: 1
-  prescreened_at: '2026-12-17T01:04:21+08:00'
+  prescreened_at: '2026-12-17T07:58:03+08:00'
   prescreen_delay_ms: 3000
   prescreen_pool: 2
   prescreen_survivors: 1
